@@ -1,0 +1,17 @@
+816c86e9244a1932309610888735bf77 *DESCRIPTION
+ddb680071257623075ad5cc1bbcb91de *NAMESPACE
+5c04f944a04c2a89a8c5dea03778f945 *NEWS.md
+b3e248664ebbfabb2828631b02b373e2 *R/aitchison.R
+f5a23c28be7e31224e8fdff0605640a3 *R/fkcentroids-package.R
+208cb55ac1e3c010c9545fae4b7caa34 *R/fkmeans.R
+fa196f2b9f0a9540f6e4c6b56828018a *R/fkmedians.R
+b3b9f446c0c6bc8e9a863f9e603aa128 *R/seoul_bike.R
+b1d404bf8f34f0fdbbaf45365b8e4c6e *R/sync.R
+e701fd346c4134a65cfa42fcd37c1571 *data/seoul_bike.rda
+55e3e07d5ef9b150c48d68bffdb807d7 *man/X2Xclrv.Rd
+c307f630eeb29d0966f43b6714ae39ee *man/Xclrv2X.Rd
+cc257bb5ae5b9eac8a0f6cec4b80b9f6 *man/fkcentroids-package.Rd
+09b0322d1c08105252f00fe152fe3c64 *man/fkmeans.Rd
+9399168047f5bc636c4c2cb292e891ed *man/fkmedians.Rd
+5347ddc4f63907638fef0e7b692ee5df *man/seoul_bike.Rd
+6469157be26bb560a33782094380ed68 *man/syncftn.Rd
